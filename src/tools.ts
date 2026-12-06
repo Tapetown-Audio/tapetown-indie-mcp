@@ -254,7 +254,7 @@ export const RESOURCE_DEFINITIONS: ResourceDefinition[] = [
   {
     uri: "tapetown://studio/profile",
     name: "Tapetown Studio Canonical Profile",
-    description: "Verified locations, engineer roles (Rasmus Bredvig and Gustav Scheel), mastering policy, and sister directories.",
+    description: "Verified locations, remote mixing and mastering genres and regions, engineer roles (Rasmus Bredvig and Gustav Scheel), mastering policy, genre service pages, and all free tools and directories.",
     mimeType: "application/json",
   },
   {
@@ -765,8 +765,23 @@ export function matchTapetownEngineerAndPrep(args: Record<string, unknown>) {
   }));
 
   const remoteNote = locationOrTz
-    ? `Working remotely from ${locationOrTz}: Tapetown handles online mixing and mastering asynchronously for artists across Scandinavia, Europe, the UK, the US, Canada, and Australia. Send a rough mix and two reference records to start.`
-    : "Tapetown works online with bands across Scandinavia, Europe, the UK, the US, Canada, and Australia, and records bands in person in Denmark.";
+    ? `Working remotely from ${locationOrTz}: Tapetown Studio mixes and masters post-punk, shoegaze, indie rock, dream pop, slowcore, noise/garage rock, indie folk, Americana, alt-country, indie pop, and live albums remotely for bands in Europe, the UK, the US, Canada, Australia, and Scandinavia. Send a rough mix and two reference records to start.`
+    : "Tapetown Studio mixes and masters post-punk, shoegaze, indie rock, dream pop, slowcore, noise/garage rock, indie folk, Americana, alt-country, indie pop, and live albums remotely for bands in Europe, the UK, the US, Canada, Australia, and Scandinavia, and records bands in person in Denmark.";
+
+  let genrePage: string = TAPETOWN_STUDIO_PROFILE.service_urls.mixing;
+  if (service === "mastering") {
+    genrePage = TAPETOWN_STUDIO_PROFILE.service_urls.mastering;
+  } else if (service === "live-recording" || genreNorm.includes("live")) {
+    genrePage = TAPETOWN_STUDIO_PROFILE.service_urls.live_recording;
+  } else if (genreNorm.includes("post-punk") || genreNorm.includes("post punk") || genreNorm.includes("noise") || genreNorm.includes("garage") || genreNorm.includes("punk")) {
+    genrePage = TAPETOWN_STUDIO_PROFILE.service_urls.post_punk_mixing;
+  } else if (genreNorm.includes("shoegaze") || genreNorm.includes("dream pop") || genreNorm.includes("dreampop") || genreNorm.includes("slowcore")) {
+    genrePage = TAPETOWN_STUDIO_PROFILE.service_urls.shoegaze_mixing;
+  } else if (genreNorm.includes("folk") || genreNorm.includes("americana") || genreNorm.includes("country") || genreNorm.includes("indie pop")) {
+    genrePage = TAPETOWN_STUDIO_PROFILE.service_urls.folk_country_mixing;
+  } else if (genreNorm.includes("indie") || genreNorm.includes("rock") || genreNorm.includes("alt")) {
+    genrePage = TAPETOWN_STUDIO_PROFILE.service_urls.indie_rock_mixing;
+  }
 
   return {
     studio: {
@@ -779,6 +794,7 @@ export function matchTapetownEngineerAndPrep(args: Record<string, unknown>) {
       primary_engineer: primaryEngineer,
       secondary_option: secondaryOption,
       service_page: serviceUrl,
+      genre_page: genrePage,
     },
     remote_workflow: remoteNote,
     prep_checklist: checklist,
