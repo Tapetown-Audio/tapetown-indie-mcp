@@ -1,0 +1,30 @@
+{
+  "feed_status": "awaiting_sync",
+  "synced_from": null,
+  "note": "No local tapetown-pressing JSON feed was bundled in this build. Pass --pressing-file <path-to-pressing-feed.json> or set PRESSING_FEED_FILE to bundle primary-source published pressing prices. Never invent plant prices.",
+  "directories": {
+    "vinyl": "https://vinylpressing.tapetownstudio.com/",
+    "cassette": "https://cassetteduplication.tapetownstudio.com/"
+  },
+  "schema_version": 1,
+  "expected_plant_schema": {
+    "id": "string (slug)",
+    "name": "string",
+    "format": "vinyl | cassette",
+    "country": "ISO 3166-1 alpha-2",
+    "region": "Europe | UK | North America | Other",
+    "website": "https://...",
+    "directory_url": "https://vinylpressing.tapetownstudio.com/... or https://cassetteduplication.tapetownstudio.com/...",
+    "source_url": "Primary plant price-list URL",
+    "turnaround_weeks": "string | null",
+    "price_tiers": [
+      {
+        "quantity": "number (e.g. 100, 250, 300, 500)",
+        "spec": "string (e.g. '12-inch 140g black vinyl, standard jacket')",
+        "currency": "EUR | USD | GBP | DKK",
+        "total_price": "number"
+      }
+    ]
+  },
+  "plants": []
+}

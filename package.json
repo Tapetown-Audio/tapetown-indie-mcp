@@ -1,0 +1,61 @@
+{
+  "name": "@tapetown-audio/indie-mcp",
+  "version": "0.1.0",
+  "description": "Strictly read-only public MCP server for Tapetown Studio's Indie Label Directory, Tapetown Sessions archive, pressing plant feeds, and mixing/mastering engineer prep.",
+  "author": {
+    "name": "Tapetown Studio (Rasmus Bredvig & Gustav Scheel)",
+    "url": "https://www.tapetownstudio.com/"
+  },
+  "contributors": [
+    {
+      "name": "Rasmus Bredvig",
+      "url": "https://www.tapetownstudio.com/rasmus-bredvig"
+    },
+    {
+      "name": "Gustav Scheel",
+      "url": "https://www.tapetownstudio.com/gustav-scheel"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tapetown-audio/tapetown-indie-mcp.git"
+  },
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "bin": {
+    "tapetown-indie-mcp": "./bin/tapetown-indie-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build:data": "node scripts/build-datasets.mjs",
+    "test": "node --test test/mcp.test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "indie-labels",
+    "music",
+    "recording-studio",
+    "mixing",
+    "mastering",
+    "tapetown"
+  ],
+  "homepage": "https://www.tapetownstudio.com/",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20261201.0",
+    "typescript": "^5.8.0",
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Strictly read-only public MCP server for Tapetown Studio's public datasets.
+  // Serves bundled static data only: zero PII, zero database writes, zero secrets.
+  "name": "tapetown-indie-mcp",
+  "account_id": "5424c0e3f10e1e38d1033d320c68ff75",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  // Custom hostname on tapetownrecords.com (Cloudflare for SaaS, matching
+  // indielabels.tapetownstudio.com and sessions.tapetownstudio.com).
+  // Requires Rasmus's explicit OK + Wix DNS CNAME before live deploy.
+  "routes": [
+    { "pattern": "mcp.tapetownstudio.com/*", "zone_name": "tapetownrecords.com" }
+  ]
+}
