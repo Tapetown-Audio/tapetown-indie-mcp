@@ -30,7 +30,7 @@ async function postMcp(payload, env = {}) {
 
 test("dataset stats reflect bundled public Tapetown data", () => {
   const stats = getDatasetStats();
-  assert.equal(stats.labels, 289);
+  assert.equal(stats.labels, 312);
   assert.equal(stats.genres, 17);
   assert.equal(stats.sessions, 78);
   assert.equal(stats.pressing_feed_status, "awaiting_sync");
@@ -79,7 +79,10 @@ test("tool: search_indie_labels filters by genre, country, region, demos, and ar
   const shoegazeDemos = searchIndieLabels({ genre: "shoegaze", accepts_demos: true, limit: 10 });
   assert.ok(shoegazeDemos.total_matches >= 1);
   for (const l of shoegazeDemos.labels) {
-    assert.ok(l.genres.includes("shoegaze"));
+    assert.ok(
+      l.genres.includes("shoegaze") ||
+        (l.other_styles || []).some((s) => s.toLowerCase().includes("shoegaze"))
+    );
     assert.equal(l.demo_policy.status, "accepts");
     assert.ok(l.directory_page.startsWith("https://indielabels.tapetownstudio.com/labels/"));
   }

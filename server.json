@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tapetown-audio/tapetown-indie-mcp",
+  "title": "Tapetown Studio Indie Music MCP",
+  "description": "Read-only indie label directory, sessions archive, and mix/master prep from Tapetown Studio.",
+  "websiteUrl": "https://www.tapetownstudio.com/",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/Tapetown-Audio/tapetown-indie-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tapetownstudio.com/mcp"
+    }
+  ]
+}

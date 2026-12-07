@@ -1,7 +1,7 @@
 {
   "source": "https://indielabels.tapetownstudio.com/",
   "attribution": "Label data from Discogs (CC0 data dump), MusicBrainz (CC0), and the labels' own pages, curated by Tapetown Studio.",
-  "count": 289,
+  "count": 312,
   "genres": [
     {
       "slug": "indie-rock",
@@ -307,6 +307,47 @@
       "demo_url": null,
       "website": "https://www.adivided.world/",
       "bandcamp": "https://awd-tapes.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "adagio830",
+      "name": "Adagio830",
+      "url": "https://indielabels.tapetownstudio.com/labels/adagio830/",
+      "city": "Berlin",
+      "country": "DE",
+      "founded_year": 1999,
+      "genres": [
+        "post-punk",
+        "indie-rock"
+      ],
+      "other_styles": [
+        "screamo",
+        "hardcore",
+        "emo",
+        "post-metal"
+      ],
+      "formats": [
+        "vinyl",
+        "cassette"
+      ],
+      "description": "Berlin DIY vinyl label connecting jagged post-punk and urgent indie rock with European screamo and hardcore roots. Records hit hard with live-room drums, trebly overdriven guitars, and raw, shouted or deadpan vocals.",
+      "artists": [
+        "Pieuvre",
+        "Zann",
+        "Sed Non Satiata",
+        "Sport",
+        "Ghostlimb",
+        "Lord Snow",
+        "Nadja",
+        "Adorno",
+        "Deadverse",
+        "HOLY"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission policy is posted on the label's website or Bandcamp.",
+      "demo_url": null,
+      "website": "http://www.adagio830.de/",
+      "bandcamp": "https://adagio830-records.bandcamp.com/",
       "quiet": false
     },
     {
@@ -740,6 +781,87 @@
       "quiet": false
     },
     {
+      "id": "back-to-beat-records",
+      "name": "Back To Beat Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/back-to-beat-records/",
+      "city": "Bergen",
+      "country": "NO",
+      "founded_year": null,
+      "genres": [
+        "garage-rock",
+        "punk-rock",
+        "indie-rock"
+      ],
+      "other_styles": [
+        "garage punk",
+        "power pop"
+      ],
+      "formats": [
+        "vinyl",
+        "cassette"
+      ],
+      "description": "Bergen underground label releasing fast Norwegian garage punk, scrappy garage rock, and punchy guitar indie on vinyl and tape. Songs are short, loud, and hook-driven with raw live-band energy.",
+      "artists": [
+        "Romskip",
+        "Sklitakling",
+        "The Hiveminds",
+        "The Frantic V",
+        "The Sensation Seekers",
+        "The Wednesday Knights",
+        "Hotel Hotel",
+        "The Higher State",
+        "The Loons",
+        "The Maharajas"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission guidelines are posted on Bandcamp.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://backtobeat.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "bad-afro-records",
+      "name": "Bad Afro Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/bad-afro-records/",
+      "city": "Copenhagen",
+      "country": "DK",
+      "founded_year": 1996,
+      "genres": [
+        "psych-rock",
+        "indie-rock",
+        "garage-rock"
+      ],
+      "other_styles": [
+        "stoner rock",
+        "surf rock",
+        "punk"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Copenhagen label built on fuzzy Scandinavian garage rock, swirling sixties-rooted psych rock, and raw indie rock guitars. Records sound live, analog, and amp-driven, heavy on wah, Farfisa organs, and pounding drums.",
+      "artists": [
+        "Baby Woodrose",
+        "Uffe Lorenzen",
+        "Dolly Rocker Movement",
+        "The Flaming Sideburns",
+        "Sweatmaster",
+        "On Trial",
+        "The Royal Beat Conspiracy",
+        "Silver",
+        "The Defectors",
+        "The Setting Son"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No explicit demo submission policy is stated on the label's website.",
+      "demo_url": null,
+      "website": "http://badafro.dk/",
+      "bandcamp": "https://badafrorecords.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "bar-none-records",
       "name": "Bar/None Records",
       "url": "https://indielabels.tapetownstudio.com/labels/bar-none-records/",
@@ -817,6 +939,47 @@
       "demo_url": null,
       "website": "https://www.basinrock.co.uk/",
       "bandcamp": "https://basinrock.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "bat-cave-productions",
+      "name": "Bat-Cave Productions",
+      "url": "https://indielabels.tapetownstudio.com/labels/bat-cave-productions/",
+      "city": "Wrocław",
+      "country": "PL",
+      "founded_year": null,
+      "genres": [
+        "post-punk"
+      ],
+      "other_styles": [
+        "deathrock",
+        "coldwave",
+        "darkwave",
+        "goth-punk"
+      ],
+      "formats": [
+        "vinyl",
+        "cd",
+        "cassette"
+      ],
+      "description": "Wroclaw DIY label and mailorder championing dark post-punk, jagged deathrock, and European coldwave. Expect raw bass-led grooves, echoing angular guitars, urgent drum beats, and dramatic underground punk energy.",
+      "artists": [
+        "Schröttersburg",
+        "Belgrado",
+        "Altar De Fey",
+        "Apokalipstick",
+        "Gossip Collar",
+        "Huta Plastiku",
+        "Shadow's Distress",
+        "Diavol Strâin",
+        "Cold Union",
+        "Cabaret Fantôme"
+      ],
+      "demo_status": "accepts",
+      "demo_note": "Accepts demos from bands in post-punk, deathrock, coldwave, and related dark underground styles; check their demo policy page for physical CD submission instructions.",
+      "demo_url": "https://www.batcaveproductions.pl/demo-policy/",
+      "website": "https://www.batcaveproductions.pl/",
+      "bandcamp": "https://batcaveproductions.bandcamp.com/",
       "quiet": false
     },
     {
@@ -1085,6 +1248,46 @@
       "demo_url": null,
       "website": "https://www.birthdaycakemedia.com/",
       "bandcamp": "https://birthdaycakerecords.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "birthdiy",
+      "name": "Birthdiy",
+      "url": "https://indielabels.tapetownstudio.com/labels/birthdiy/",
+      "city": null,
+      "country": "US",
+      "founded_year": null,
+      "genres": [
+        "dream-pop",
+        "indie-rock",
+        "lo-fi"
+      ],
+      "other_styles": [
+        "bedroom pop",
+        "jangle pop",
+        "shoegaze"
+      ],
+      "formats": [
+        "cassette"
+      ],
+      "description": "DIY sister net-label to Spirit Goth releasing bedroom dream pop, chorus-soaked guitars, drum-machine indie pop, and lo-fi guitar records on digital and cassette. Mixes stay intimate, tape-warm, and vocal-forward.",
+      "artists": [
+        "Ghost Plains",
+        "Lauds",
+        "Holy Vision",
+        "Sakkaris",
+        "Spooky Boys",
+        "Copperplate",
+        "Holy Hour",
+        "Seventeen Years",
+        "Side Thing",
+        "The Mighty Project"
+      ],
+      "demo_status": "accepts",
+      "demo_note": "Submit demos through the Submissions page on the Spirit Goth website, which handles submissions for Spirit Goth and Birthdiy.",
+      "demo_url": "https://spiritgoth.com/pages/submissions",
+      "website": "https://birthdiy.com/",
+      "bandcamp": "https://birthdiy.bandcamp.com/",
       "quiet": false
     },
     {
@@ -1648,6 +1851,46 @@
       "demo_url": null,
       "website": "https://www.cartoncartoncarton.com/",
       "bandcamp": "https://cartonrecords.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "casa-del-puente-discos",
+      "name": "Casa del Puente Discos",
+      "url": "https://indielabels.tapetownstudio.com/labels/casa-del-puente-discos/",
+      "city": "Mar del Plata",
+      "country": "AR",
+      "founded_year": 2002,
+      "genres": [
+        "alternative-rock",
+        "shoegaze"
+      ],
+      "other_styles": [
+        "dream pop",
+        "post-punk",
+        "electronic"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Mar del Plata and Buenos Aires label releasing coastal Argentine shoegaze, atmospheric alternative rock, dream pop, and synth-touched indie. Records build dense guitar washes over steady post-punk basslines and clean, spacious mixes.",
+      "artists": [
+        "Tomates en Verano",
+        "Altocamet",
+        "Atrás Hay Truenos",
+        "Emisor",
+        "Nadar de Noche",
+        "Flavio Etcheto",
+        "Bk",
+        "Buenos Vampiros",
+        "DIIV",
+        "Jerónimo Escajal"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No public demo submission instructions are listed on the website or Bandcamp.",
+      "demo_url": null,
+      "website": "http://casadelpuentediscos.com/",
+      "bandcamp": "https://casadelpuentediscos.bandcamp.com/",
       "quiet": false
     },
     {
@@ -2788,6 +3031,47 @@
       "quiet": false
     },
     {
+      "id": "dot-dash",
+      "name": "Dot Dash",
+      "url": "https://indielabels.tapetownstudio.com/labels/dot-dash/",
+      "city": "Melbourne",
+      "country": "AU",
+      "founded_year": 2004,
+      "genres": [
+        "indie-rock",
+        "indie-pop",
+        "lo-fi"
+      ],
+      "other_styles": [
+        "dream pop",
+        "alternative pop",
+        "singer-songwriter"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Melbourne imprint focused on Australian and New Zealand indie rock, off-kilter indie pop, and hazy bedroom-rooted guitar music. Production varies from bright studio pop hooks to warm, tape-textured lo-fi arrangements.",
+      "artists": [
+        "Mouseatouille",
+        "Stella Donnelly",
+        "Methyl Ethel",
+        "Sunbeam Sound Machine",
+        "Ned Collette",
+        "Wolf & Cub",
+        "Deloris",
+        "New Buffalo",
+        "Carla Geneve",
+        "Donny Benet"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No explicit demo submission policy is posted on the Dot Dash page.",
+      "demo_url": null,
+      "website": "https://remotecontrolrecords.com.au/dot-dash/",
+      "bandcamp": "https://dotdashrecordings.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "dot-dash-sounds",
       "name": "Dot Dash Sounds",
       "url": "https://indielabels.tapetownstudio.com/labels/dot-dash-sounds/",
@@ -3850,6 +4134,46 @@
       "quiet": false
     },
     {
+      "id": "froh-and-munter-records",
+      "name": "Froh & Munter Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/froh-and-munter-records/",
+      "city": "Berlin",
+      "country": "DE",
+      "founded_year": null,
+      "genres": [
+        "indie-pop",
+        "indie-folk"
+      ],
+      "other_styles": [
+        "lo-fi",
+        "singer-songwriter",
+        "experimental"
+      ],
+      "formats": [
+        "cassette",
+        "cd"
+      ],
+      "description": "Berlin DIY label putting out intimate German indie folk, offbeat indie pop, and home-recorded acoustic songs on limited cassettes, CD-Rs, and Bandcamp downloads. Arrangements stay stripped back around acoustic guitars, dry vocals, and quirky bedroom percussion.",
+      "artists": [
+        "Claudius Loik",
+        "Tom Liwa",
+        "Lutz Steinbrück",
+        "Daniel Decker",
+        "Diametral",
+        "John Doe Experience",
+        "Oskar Ich",
+        "Rondoprinz",
+        "Sundown",
+        "Johannes Geiß"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission guidelines are posted on Bandcamp.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://frohundmunter.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "fruits-de-mer-records",
       "name": "Fruits de Mer Records",
       "url": "https://indielabels.tapetownstudio.com/labels/fruits-de-mer-records/",
@@ -3887,6 +4211,48 @@
       "demo_url": "http://www.fruitsdemerrecords.com/contact.html",
       "website": "http://www.fruitsdemerrecords.com/",
       "bandcamp": null,
+      "quiet": false
+    },
+    {
+      "id": "frustration-jazz",
+      "name": "Frustration Jazz",
+      "url": "https://indielabels.tapetownstudio.com/labels/frustration-jazz/",
+      "city": "Hobart",
+      "country": "AU",
+      "founded_year": 2016,
+      "genres": [
+        "lo-fi",
+        "indie-folk",
+        "psych-rock"
+      ],
+      "other_styles": [
+        "experimental",
+        "improvisation",
+        "ambient",
+        "drone"
+      ],
+      "formats": [
+        "cassette",
+        "cd"
+      ],
+      "description": "Hobart micro-label issuing rough-edged Australian indie folk, psychedelic guitar experiments, and improvised acoustic tape recordings in small cassette and CD-R runs. Recordings favour close room ambience, unvarnished strings, and loose, live-in-the-room performances.",
+      "artists": [
+        "Tim Panaretos",
+        "Agrestal Light",
+        "The Lean Inns",
+        "Clinton Green",
+        "David Palliser",
+        "Bad Magic",
+        "Carla Oliver",
+        "DFFDL",
+        "DUO",
+        "Erin K Taylor"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission policy is stated on Bandcamp.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://frustrationjazz.bandcamp.com",
       "quiet": false
     },
     {
@@ -3930,6 +4296,46 @@
       "demo_url": null,
       "website": "https://fulltimehobby.co.uk",
       "bandcamp": "https://fulltimehobby.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "furia",
+      "name": "Furia",
+      "url": "https://indielabels.tapetownstudio.com/labels/furia/",
+      "city": "San José",
+      "country": "CR",
+      "founded_year": null,
+      "genres": [
+        "shoegaze",
+        "emo",
+        "dream-pop"
+      ],
+      "other_styles": [
+        "indie rock",
+        "punk"
+      ],
+      "formats": [
+        "cassette",
+        "vinyl"
+      ],
+      "description": "San Jose DIY collective putting out Costa Rican shoegaze, emo-leaning guitar rock, and reverb-heavy dream pop on cassettes and co-released vinyl. Songs blend soaring delay guitars with urgent, melodic Spanish vocals.",
+      "artists": [
+        "Adiós Cometa",
+        "Cacomixtle",
+        "Todas Las Cosas",
+        "Lentamente",
+        "A Su Ladera",
+        "Cabeza De Agua",
+        "Estación Sur",
+        "Gol Olímpico",
+        "Jardín Animal",
+        "Lumtz"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No public demo submission policy is posted on Bandcamp.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://sellofuria.bandcamp.com",
       "quiet": false
     },
     {
@@ -4091,6 +4497,45 @@
       "demo_url": null,
       "website": "https://www.ganacherecords.com/",
       "bandcamp": "https://ganacherecords.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "general-manager",
+      "name": "General Manager",
+      "url": "https://indielabels.tapetownstudio.com/labels/general-manager/",
+      "city": "Chapel Hill",
+      "country": "US",
+      "founded_year": null,
+      "genres": [
+        "shoegaze",
+        "lo-fi"
+      ],
+      "other_styles": [
+        "ambient",
+        "experimental",
+        "electronic"
+      ],
+      "formats": [
+        "vinyl",
+        "cassette"
+      ],
+      "description": "North Carolina underground label issuing home-recorded shoegaze, fuzzy lo-fi rock, and leftfield ambient tape releases on Bandcamp and small physical runs. Recordings keep tape hiss, saturated guitars, and raw bedroom mixes intact.",
+      "artists": [
+        "Fae Trap",
+        "Riffs",
+        "Caruso",
+        "Brinq",
+        "Arturo Inscenato",
+        "Dragon Assist",
+        "Gallus Mag",
+        "Gio Mesto",
+        "Estrojet"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission policy is stated on the label's Bandcamp page.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "http://generalmanager.bandcamp.com",
       "quiet": false
     },
     {
@@ -4776,6 +5221,44 @@
       "demo_url": "https://humanworthmusic.com/pages/contact",
       "website": "https://humanworthmusic.com/",
       "bandcamp": "https://humanworth.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "humungulus-records",
+      "name": "Humungulus Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/humungulus-records/",
+      "city": null,
+      "country": "US",
+      "founded_year": null,
+      "genres": [
+        "emo",
+        "slowcore",
+        "post-rock"
+      ],
+      "other_styles": [
+        "screamo",
+        "hardcore",
+        "post-hardcore"
+      ],
+      "formats": [
+        "vinyl",
+        "cd",
+        "cassette"
+      ],
+      "description": "Small California DIY label and physical distro pressing raw emo, slowcore, screamo, and guitar-driven post-rock on vinyl, CD, and cassette. Records lean into unpolished guitars, shifting loud-quiet dynamics, and close room-mic drums.",
+      "artists": [
+        "Purl",
+        "Setsuko And Seita",
+        "Funds For Jimmy",
+        "P.E.E.",
+        "Cordis Die",
+        "Skookum"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No public demo submission policy is stated on the label's storefront.",
+      "demo_url": null,
+      "website": "https://humungulus.square.site/",
+      "bandcamp": null,
       "quiet": false
     },
     {
@@ -6126,6 +6609,46 @@
       "quiet": false
     },
     {
+      "id": "make-me-happy",
+      "name": "Make Me Happy",
+      "url": "https://indielabels.tapetownstudio.com/labels/make-me-happy/",
+      "city": "Athens",
+      "country": "GR",
+      "founded_year": null,
+      "genres": [
+        "indie-pop",
+        "shoegaze"
+      ],
+      "other_styles": [
+        "jangle pop",
+        "dream pop",
+        "synth-pop"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Athens indie label focused on bright jangle pop, guitar-heavy shoegaze, and melodic dream pop, often co-releasing vinyl editions with US indie partners like Shelflife Records. Songs emphasize chiming twelve-string hooks, fuzz pedals, and crisp rhythmic drive.",
+      "artists": [
+        "Sugar For The Pill",
+        "Youth Valley",
+        "Ta Toy Boy",
+        "The Model Spy",
+        "Viceroy",
+        "The Lions Constellation",
+        "One Night Suzan",
+        "Impossible Tymes",
+        "Next Time Passions",
+        "Royal Arch"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No public demo submission policy is stated on the label's Bandcamp page.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://make-me-happy.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "mangel",
       "name": "Mangel",
       "url": "https://indielabels.tapetownstudio.com/labels/mangel/",
@@ -6829,6 +7352,46 @@
       "quiet": false
     },
     {
+      "id": "motion-ward",
+      "name": "Motion Ward",
+      "url": "https://indielabels.tapetownstudio.com/labels/motion-ward/",
+      "city": "Los Angeles",
+      "country": "US",
+      "founded_year": 2015,
+      "genres": [
+        "dream-pop"
+      ],
+      "other_styles": [
+        "ambient",
+        "electronic",
+        "downtempo",
+        "dub techno"
+      ],
+      "formats": [
+        "vinyl",
+        "cassette"
+      ],
+      "description": "Los Angeles label balancing misty, vocal-led dream pop with deep ambient, dub-tinged electronics, and slow tape-loop arrangements. Songs drift at low tempos with submerged vocals, soft synth pads, and subdued percussion.",
+      "artists": [
+        "Hysterical Love Project",
+        "Ulla Straus",
+        "Perlah",
+        "Sta Dormida",
+        "Lavurn",
+        "Ultrafog",
+        "Gustav Kemps",
+        "Cancer House",
+        "Brown Irvin",
+        "JS"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission instructions are listed on the website or Bandcamp.",
+      "demo_url": null,
+      "website": "https://www.motionward.com/",
+      "bandcamp": "https://motionward.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "mouthwatering-records",
       "name": "Mouthwatering Records",
       "url": "https://indielabels.tapetownstudio.com/labels/mouthwatering-records/",
@@ -7061,6 +7624,47 @@
       "demo_url": null,
       "website": null,
       "bandcamp": "https://nyahhrecords.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "overlook-hotel-records",
+      "name": "Overlook Hotel Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/overlook-hotel-records/",
+      "city": "Cincinnati",
+      "country": "US",
+      "founded_year": 1999,
+      "genres": [
+        "post-punk",
+        "darkwave"
+      ],
+      "other_styles": [
+        "synthpop",
+        "ambient",
+        "electronic",
+        "progressive rock"
+      ],
+      "formats": [
+        "cd",
+        "cassette"
+      ],
+      "description": "Cincinnati underground label issuing brooding darkwave, chorus-heavy post-punk, and home-recorded synthpop alongside ambient side projects. Tracks lean on cold drum machines, moody analog synths, and reverb-washed baritone vocals.",
+      "artists": [
+        "Before After Again",
+        "Kevin D. Hartnell",
+        "Cambium",
+        "Dronefly",
+        "Ghost of Altalena",
+        "La Notte",
+        "Room 237",
+        "Sean DeCataldo",
+        "Thal",
+        "The Antoni Tashev Project"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No open demo submission policy is stated on the website or Bandcamp.",
+      "demo_url": null,
+      "website": "http://overlookhotelrecords.com",
+      "bandcamp": "https://overlookhotelrecords.bandcamp.com/",
       "quiet": false
     },
     {
@@ -7515,6 +8119,46 @@
       "demo_url": "https://www.ramalama.se/about",
       "website": "https://www.ramalama.se/",
       "bandcamp": "https://ramalama.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "remote-control",
+      "name": "Remote Control",
+      "url": "https://indielabels.tapetownstudio.com/labels/remote-control/",
+      "city": "Melbourne",
+      "country": "AU",
+      "founded_year": 2001,
+      "genres": [
+        "alternative-rock",
+        "indie-rock"
+      ],
+      "other_styles": [
+        "indie pop",
+        "electronic",
+        "folk rock"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Melbourne independent label and ANZ release partner covering guitar-led alternative rock, songwriter-driven indie rock, and broader independent catalog releases. Records range from raw punk-folk bands to full-studio international indie albums.",
+      "artists": [
+        "Julia Jacklin",
+        "Rowena Wise",
+        "The Smith Street Band",
+        "Fontaines D.C.",
+        "The Mountain Goats",
+        "Queens Of The Stone Age",
+        "Ed Kuepper",
+        "Party Dozen",
+        "Basement Jaxx",
+        "The White Stripes"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No open public demo submission form is listed on the label's website.",
+      "demo_url": null,
+      "website": "http://www.remotecontrolrecords.com.au/",
+      "bandcamp": "https://remotecontrol.bandcamp.com/",
       "quiet": false
     },
     {
@@ -9240,6 +9884,46 @@
       "quiet": false
     },
     {
+      "id": "static-age",
+      "name": "Static Age",
+      "url": "https://indielabels.tapetownstudio.com/labels/static-age/",
+      "city": "Berlin",
+      "country": "DE",
+      "founded_year": 2009,
+      "genres": [
+        "post-punk",
+        "punk-rock"
+      ],
+      "other_styles": [
+        "synth-punk",
+        "hardcore",
+        "garage punk"
+      ],
+      "formats": [
+        "vinyl",
+        "cassette"
+      ],
+      "description": "Berlin Neukolln shop and vinyl label dedicated to wired post-punk, abrasive punk rock, and cold synth-punk. Pressings sound dry, taut, and confrontational, driven by clipped guitar riffs and tight, snappy snare hits.",
+      "artists": [
+        "The Fulmars",
+        "Schimmel Über Berlin",
+        "AUS",
+        "Beton Combo",
+        "Bi-Marks",
+        "Heavy Metal",
+        "Life Fucker",
+        "Piss",
+        "Cosey Mueller",
+        "Cult Values"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission instructions are listed on the store website or Bandcamp.",
+      "demo_url": null,
+      "website": "http://www.staticshockmusik.com/",
+      "bandcamp": "https://staticagemusik.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "static-shock-records",
       "name": "Static Shock Records",
       "url": "https://indielabels.tapetownstudio.com/labels/static-shock-records/",
@@ -9316,6 +10000,46 @@
       "demo_url": "https://www.stickman-records.com/label/label-faq",
       "website": "https://www.stickman-records.com/",
       "bandcamp": "https://stickmanrecords.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "stolen-body-records",
+      "name": "Stolen Body Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/stolen-body-records/",
+      "city": "Bristol",
+      "country": "GB",
+      "founded_year": 2012,
+      "genres": [
+        "psych-rock"
+      ],
+      "other_styles": [
+        "garage rock",
+        "stoner rock",
+        "doom",
+        "post-punk"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Bristol label and record shop releasing loud psych rock, garage-psych, and fuzz-heavy underground guitar albums from UK and European bands. Recordings lean into overdrive, motorik rhythms, swirling guitars, and thick low-end punch.",
+      "artists": [
+        "Dreamwave",
+        "Gondhawa",
+        "Gros Coeur",
+        "Ivan The Tolerable",
+        "Ouzo Bazooka",
+        "The Sunflowers",
+        "King Gizzard And The Lizard Wizard",
+        "Os Noctàmbulos",
+        "CHEW",
+        "Karkara"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No separate demo submission page URL was confirmed during verification; check the label's website for current submission status.",
+      "demo_url": null,
+      "website": "http://stolenbodyrecords.co.uk/",
+      "bandcamp": "https://stolenbodyrecords.bandcamp.com/",
       "quiet": false
     },
     {
@@ -9636,6 +10360,45 @@
       "demo_url": null,
       "website": "https://www.suburbanrelapse.com/",
       "bandcamp": "https://suburbanrelapse.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "suena-fuerte",
+      "name": "Suena Fuerte",
+      "url": "https://indielabels.tapetownstudio.com/labels/suena-fuerte/",
+      "city": "Madrid",
+      "country": "ES",
+      "founded_year": 2013,
+      "genres": [
+        "alternative-rock",
+        "slowcore",
+        "shoegaze"
+      ],
+      "other_styles": [
+        "post-rock",
+        "dark pop",
+        "folk rock"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Madrid DIY label putting out moody Spanish-language alternative rock, slowcore, and shoegaze with dry, grounded drums and patient, distorted guitar arrangements. Often co-releases vinyl pressings with allied Spanish indie labels.",
+      "artists": [
+        "La Jetee",
+        "The Secret Society",
+        "CURVA",
+        "Dani Llamas",
+        "RRUCCULLA",
+        "Captagon",
+        "La Jetée",
+        "Süma"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No public demo submission policy is listed on the label's Bandcamp page.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://suenafuerte.bandcamp.com/",
       "quiet": false
     },
     {
@@ -10807,6 +11570,44 @@
       "quiet": false
     },
     {
+      "id": "vogor-records",
+      "name": "Vogor Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/vogor-records/",
+      "city": "Reykjavík",
+      "country": "IS",
+      "founded_year": 2001,
+      "genres": [
+        "lo-fi",
+        "indie-rock",
+        "shoegaze"
+      ],
+      "other_styles": [
+        "post-rock",
+        "ambient",
+        "experimental"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Reykjavik artist-run studio and label putting out slow-burning Icelandic shoegaze, lo-fi indie rock, and textured post-rock. Records pair long reverb tails and acoustic instruments such as harp or strings with hazy electric guitars.",
+      "artists": [
+        "Stafrænn Hákon",
+        "Vogor",
+        "Calder",
+        "Haugar",
+        "JOHL IUJV",
+        "Per: Segulsvið",
+        "OPandolfo"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No open demo submission policy is stated on the website.",
+      "demo_url": null,
+      "website": "https://www.vogorrecords.com/",
+      "bandcamp": null,
+      "quiet": false
+    },
+    {
       "id": "voice-of-the-unheard",
       "name": "Voice Of The Unheard",
       "url": "https://indielabels.tapetownstudio.com/labels/voice-of-the-unheard/",
@@ -10999,6 +11800,87 @@
       "quiet": false
     },
     {
+      "id": "wave-tension-records",
+      "name": "Wave Tension Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/wave-tension-records/",
+      "city": "Eindhoven",
+      "country": "NL",
+      "founded_year": 2017,
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "other_styles": [
+        "coldwave",
+        "minimal synth",
+        "ebm"
+      ],
+      "formats": [
+        "vinyl",
+        "cassette"
+      ],
+      "description": "Eindhoven vinyl and cassette label specializing in icy darkwave, motorik post-punk, coldwave, and minimal synth. Releases pair pulsing bass sequencers and rigid drum machines with flanged guitars and cavernous vocal reverb.",
+      "artists": [
+        "Oppenheimer MKII",
+        "Staatseinde",
+        "Bleib Modern",
+        "Neon Lies",
+        "Raderkraft",
+        "Shad Shadows",
+        "Camy Huot",
+        "Factice Factory",
+        "Filmmaker",
+        "Glaring"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission policy is stated on the label's Bandcamp page.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://wavetensionrecords.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "we-here-and-now",
+      "name": "We Here & Now",
+      "url": "https://indielabels.tapetownstudio.com/labels/we-here-and-now/",
+      "city": "Stratford",
+      "country": "CA",
+      "founded_year": 2022,
+      "genres": [
+        "psych-rock",
+        "lo-fi",
+        "noise-rock"
+      ],
+      "other_styles": [
+        "drone",
+        "experimental",
+        "ambient"
+      ],
+      "formats": [
+        "vinyl",
+        "cassette"
+      ],
+      "description": "Ontario DIY label putting out heavy psychedelic rock, abrasive noise rock, and trance-like lo-fi guitar jams on vinyl and cassette. Records favour long improvised stretches, fuzzed-out amps, and raw live recording energy.",
+      "artists": [
+        "Thresher",
+        "Underground Mountains",
+        "The Band Whose Name Is A Symbol",
+        "Some Became Hollow Tubes",
+        "Mike Watt",
+        "Metal Machine Ascension",
+        "The Milkers",
+        "Pallbearer Industry",
+        "Damo Suzuki",
+        "Fiorella16"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo submission policy is stated on Bandcamp.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://wehereandnow.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "were-trying-records",
       "name": "We're Trying Records",
       "url": "https://indielabels.tapetownstudio.com/labels/were-trying-records/",
@@ -11033,6 +11915,47 @@
       "demo_url": null,
       "website": "https://weretryingrecords.com/",
       "bandcamp": "https://weretryingrec.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "welfare-sounds-and-records",
+      "name": "Welfare sounds & records",
+      "url": "https://indielabels.tapetownstudio.com/labels/welfare-sounds-and-records/",
+      "city": "Gothenburg",
+      "country": "SE",
+      "founded_year": null,
+      "genres": [
+        "indie-rock",
+        "shoegaze",
+        "dream-pop"
+      ],
+      "other_styles": [
+        "noise pop",
+        "garage punk",
+        "post-punk"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Gothenburg musician-run studio and label releasing hazy Swedish shoegaze, chiming dream pop, and loud indie rock alongside rougher garage-punk records. Production favours wide, layered guitars, warm room tone, and rhythmic punch.",
+      "artists": [
+        "Boy With Apple",
+        "The Mary Onettes",
+        "Beverly Kills",
+        "Terra",
+        "Sylvie's Head",
+        "The Family Men",
+        "Bergslagsdiagonalen",
+        "Makthaverskan",
+        "Stefan Missios",
+        "Omni Of Halos"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No public demo submission guidelines are posted on the website.",
+      "demo_url": null,
+      "website": "http://welfaresounds.com/",
+      "bandcamp": "https://welfaresounds.bandcamp.com/",
       "quiet": false
     },
     {

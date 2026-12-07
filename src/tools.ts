@@ -403,8 +403,13 @@ export function searchIndieLabels(args: Record<string, unknown>) {
     return true;
   });
 
-  // Sort deterministic: labels accepting demos first when no explicit demo filter, then alphabetical
+  // Sort deterministic: primary genre matches first, then labels accepting demos first when no explicit demo filter, then alphabetical
   const ordered = [...matches].sort((a, b) => {
+    if (targetGenreSlug) {
+      const pa = a.genres.includes(targetGenreSlug) ? 0 : 1;
+      const pb = b.genres.includes(targetGenreSlug) ? 0 : 1;
+      if (pa !== pb) return pa - pb;
+    }
     if (!acceptsDemos) {
       const da = a.demo_status === "accepts" ? 0 : 1;
       const db = b.demo_status === "accepts" ? 0 : 1;
@@ -433,6 +438,7 @@ export function searchIndieLabels(args: Record<string, unknown>) {
       country: l.country,
       founded_year: l.founded_year,
       genres: l.genres,
+      other_styles: l.other_styles,
       formats: l.formats,
       description: l.description,
       example_artists: l.artists.slice(0, 6),
