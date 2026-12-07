@@ -1,7 +1,7 @@
 {
   "source": "https://indielabels.tapetownstudio.com/",
   "attribution": "Label data from Discogs (CC0 data dump), MusicBrainz (CC0), and the labels' own pages, curated by Tapetown Studio.",
-  "count": 261,
+  "count": 289,
   "genres": [
     {
       "slug": "indie-rock",
@@ -111,6 +111,47 @@
       "demo_url": null,
       "website": "https://www.42records.it/",
       "bandcamp": "https://42records.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "4ad",
+      "name": "4AD",
+      "url": "https://indielabels.tapetownstudio.com/labels/4ad/",
+      "city": "London",
+      "country": "GB",
+      "founded_year": 1980,
+      "genres": [
+        "indie-rock"
+      ],
+      "other_styles": [
+        "experimental",
+        "industrial",
+        "art pop",
+        "electronic"
+      ],
+      "formats": [
+        "vinyl",
+        "cd",
+        "cassette"
+      ],
+      "description": "Range is the point: deadpan spoken vocals over wiry bass and guitar, piano songs with skewed, surreal lyrics, and minute-long bursts of frantic electronic noise all sit in the same recent catalogue.",
+      "artists": [
+        "Dry Cleaning",
+        "Aldous Harding",
+        "YHWH Nailgun",
+        "Big Thief",
+        "Maria Somerville",
+        "Julia Jacklin",
+        "Ex:Re",
+        "@",
+        "Mojave 3",
+        "X Mal Deutschland"
+      ],
+      "demo_status": "does_not_accept",
+      "demo_note": "Its parent group's FAQ says 4AD does not take unsolicited demos and that each label's own A&R team finds artists.",
+      "demo_url": "https://beggars.com/contact/",
+      "website": "https://4ad.com/",
+      "bandcamp": "https://4adofficial.bandcamp.com/",
       "quiet": false
     },
     {
@@ -425,6 +466,45 @@
       "demo_url": "https://www.underwaternow.com/contact/",
       "website": "https://www.underwaternow.com/",
       "bandcamp": "https://almosthalloweentimerecords.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "aloud-music-ltd",
+      "name": "Aloud Music Ltd",
+      "url": "https://indielabels.tapetownstudio.com/labels/aloud-music-ltd/",
+      "city": null,
+      "country": "ES",
+      "founded_year": 2003,
+      "genres": [
+        "post-rock",
+        "shoegaze"
+      ],
+      "other_styles": [
+        "experimental",
+        "electronic",
+        "contemporary classical"
+      ],
+      "formats": [
+        "vinyl"
+      ],
+      "description": "Rock with an experimental bent: on the one recent record checked, blistering violin meets drums and polyrhythmic electronics, swinging between tense, dance-driven passages and ghostly calm.",
+      "artists": [
+        "Los Sara Fontán",
+        "Roko Banana",
+        "DobleCapa",
+        "Salvaguarda",
+        "Sara Zozaya",
+        "Gyoza",
+        "The Noyrd",
+        "Sacralvna",
+        "Arima",
+        "(Lo:Muêso)"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "Nothing about demos could be found; the label's own site could not be read.",
+      "demo_url": null,
+      "website": "http://aloudmusic.com/",
+      "bandcamp": "https://aloudmusic.bandcamp.com/",
       "quiet": false
     },
     {
@@ -855,6 +935,43 @@
       "quiet": false
     },
     {
+      "id": "bedroom-suck-records",
+      "name": "Bedroom Suck Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/bedroom-suck-records/",
+      "city": "Melbourne",
+      "country": "AU",
+      "founded_year": 2009,
+      "genres": [
+        "alternative-rock"
+      ],
+      "other_styles": [
+        "ambient",
+        "electronic",
+        "piano ballads",
+        "pub rock"
+      ],
+      "formats": [],
+      "description": "Slow piano ballads with weary low voices sit next to loose suburban guitar rock, home-recorded folk and wordless ambient pieces; the mood is often melancholy and plainly recorded.",
+      "artists": [
+        "Charlie Ivan Band",
+        "Sienna Thornton",
+        "Ricky Albeck",
+        "Blue Divers",
+        "Kisses",
+        "Scott & Charlene's Wedding",
+        "Blank Realm",
+        "Per Purpose",
+        "Bitch Prefect",
+        "Dag"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "The reviewed public pages do not state a demo submission policy.",
+      "demo_url": null,
+      "website": "https://bedroomsuckrecords.com/",
+      "bandcamp": "https://bedroomsuckrecords.bandcamp.com/music",
+      "quiet": false
+    },
+    {
       "id": "bella-union",
       "name": "Bella Union",
       "url": "https://indielabels.tapetownstudio.com/labels/bella-union/",
@@ -1221,6 +1338,45 @@
       "quiet": false
     },
     {
+      "id": "bsdj",
+      "name": "BSDJ",
+      "url": "https://indielabels.tapetownstudio.com/labels/bsdj/",
+      "city": "Tokyo",
+      "country": "JP",
+      "founded_year": null,
+      "genres": [
+        "emo",
+        "lo-fi"
+      ],
+      "other_styles": [
+        "screamo",
+        "metalcore"
+      ],
+      "formats": [
+        "cassette",
+        "cd"
+      ],
+      "description": "Screamed vocals tear across frantic, off-kilter guitars and pounding drums, usually recorded rough and close, as if in a small room.",
+      "artists": [
+        "Vs Self",
+        "Soccer.",
+        "Setsuko & Seita",
+        "Mil Ataris Por Segundo",
+        "Kennel Inn",
+        "Inland Years",
+        "Ryan Daniels",
+        "Adorned",
+        "Hillsboro",
+        "It Never Entered My Mind"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "Neither the shop nor the link page says anything about demos.",
+      "demo_url": null,
+      "website": "https://bsdj.app/",
+      "bandcamp": "https://bsdj.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "c86d-records",
       "name": "C86'd Records",
       "url": "https://indielabels.tapetownstudio.com/labels/c86d-records/",
@@ -1295,6 +1451,86 @@
       "demo_url": null,
       "website": null,
       "bandcamp": "https://candlepinrecords.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "capitane-records",
+      "name": "Capitane Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/capitane-records/",
+      "city": "Brussels",
+      "country": "BE",
+      "founded_year": null,
+      "genres": [
+        "punk-rock",
+        "garage-rock"
+      ],
+      "other_styles": [
+        "country",
+        "soundtrack",
+        "instrumental",
+        "chanson",
+        "electronic"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Clean, melodic guitar songs with soft atmospheric layers sit next to fast fuzzed punk, French-sung pop, a country record with a backing band and cinematic horn-led instrumentals.",
+      "artists": [
+        "FERVENTS",
+        "Under the Reefs Orchestra",
+        "Fervents",
+        "Girls In Hawaii",
+        "The Soldiers Of Love",
+        "Turner Cody",
+        "Under The Reefs Orchestra",
+        "Whoman",
+        "Mélanie Pain",
+        "Nicolas Michaux"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No explicit demo submission policy was found on the opened label pages.",
+      "demo_url": null,
+      "website": "https://capitane-records.net/",
+      "bandcamp": "https://capitane-records.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "captured-tracks",
+      "name": "Captured Tracks",
+      "url": "https://indielabels.tapetownstudio.com/labels/captured-tracks/",
+      "city": "Brooklyn",
+      "country": "US",
+      "founded_year": 2008,
+      "genres": [
+        "indie-pop",
+        "dream-pop",
+        "psych-rock"
+      ],
+      "other_styles": [
+        "1970s-style folk rock and country",
+        "Americana",
+        "R&B-leaning pop"
+      ],
+      "formats": [],
+      "description": "Warm, analogue-sounding band records: jangling twelve-string guitars and stacked harmonies, hazy reverb-soaked vocals, and some pedal steel and acoustic songs that look back to sixties and seventies pop.",
+      "artists": [
+        "The Lemon Twigs",
+        "girlpuppy",
+        "Sam Burton",
+        "Widowspeak",
+        "MMJ",
+        "Tchotchke",
+        "Mac DeMarco",
+        "Wild Nothing",
+        "DIIV",
+        "Cleaners From Venus"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": null,
+      "demo_url": null,
+      "website": "http://www.capturedtracks.com/",
+      "bandcamp": "https://capturedtracks.bandcamp.com/",
       "quiet": false
     },
     {
@@ -1903,6 +2139,46 @@
       "quiet": false
     },
     {
+      "id": "crunchy-frog",
+      "name": "Crunchy Frog",
+      "url": "https://indielabels.tapetownstudio.com/labels/crunchy-frog/",
+      "city": "Copenhagen",
+      "country": "DK",
+      "founded_year": 1994,
+      "genres": [
+        "garage-rock",
+        "indie-rock"
+      ],
+      "other_styles": [
+        "surf instrumental",
+        "rockabilly",
+        "soul",
+        "electronic",
+        "TV soundtracks",
+        "reissues"
+      ],
+      "formats": [],
+      "description": "Loud, rough-edged rock and roll with twangy guitars, stomping drums and a playful, sleazy streak, alongside surf instrumentals, retro soul and a few records that fold dance beats into fuzzed-out guitars.",
+      "artists": [
+        "PowerSolo",
+        "100%WET",
+        "The Entrepreneurs",
+        "Powersolo",
+        "The Tremolo Beer Gut",
+        "Late Runner",
+        "Junior Senior",
+        "Oliver North Boy Choir",
+        "Sterling",
+        "Superheroes"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "The reviewed label pages provide a general contact form but do not state whether unsolicited demos are accepted.",
+      "demo_url": null,
+      "website": "https://crunchy.dk/",
+      "bandcamp": "https://crunchyfrog.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "dais-records",
       "name": "Dais Records",
       "url": "https://indielabels.tapetownstudio.com/labels/dais-records/",
@@ -1984,6 +2260,46 @@
       "quiet": false
     },
     {
+      "id": "damaged-goods",
+      "name": "Damaged Goods",
+      "url": "https://indielabels.tapetownstudio.com/labels/damaged-goods/",
+      "city": null,
+      "country": "GB",
+      "founded_year": 1988,
+      "genres": [
+        "punk-rock",
+        "garage-rock"
+      ],
+      "other_styles": [
+        "sixties beat",
+        "girl-group pop",
+        "folk"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Primal, cheaply recorded rock'n'roll: thrashed guitar and drums, sometimes as a duo, girl-group harmonies over Phil Spector-style echo, and raw garage punk produced in-house with sixties beat records as the template.",
+      "artists": [
+        "Thee Headcoatees",
+        "Thee Headcoats",
+        "The Courettes",
+        "Billy Childish",
+        "Holly Golightly",
+        "The Shadracks",
+        "Thee Milkshakes",
+        "The Boys",
+        "Fabienne Delsol",
+        "CTMF"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No demo statement could be read; in a 2026 interview the owner says he picks bands he sees live.",
+      "demo_url": null,
+      "website": "http://damagedgoods.co.uk/",
+      "bandcamp": "https://damagedgoodsrecords.bandcamp.com",
+      "quiet": false
+    },
+    {
       "id": "dance-to-the-radio",
       "name": "Dance To The Radio",
       "url": "https://indielabels.tapetownstudio.com/labels/dance-to-the-radio/",
@@ -2018,6 +2334,45 @@
       "demo_url": "https://www.dancetotheradio.com/",
       "website": "https://www.dancetotheradio.com/",
       "bandcamp": "https://dancetotheradio.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "dandy-boy-records",
+      "name": "Dandy Boy Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/dandy-boy-records/",
+      "city": "Oakland",
+      "country": "US",
+      "founded_year": null,
+      "genres": [
+        "indie-rock"
+      ],
+      "other_styles": [
+        "power pop",
+        "new wave"
+      ],
+      "formats": [
+        "vinyl",
+        "cassette",
+        "cd"
+      ],
+      "description": "Many shades of guitar pop: gritty power-pop hooks, ringing jangle with boy-girl vocals over a shuffling beat, dense layered guitars with half-buried singing, and punchy new-wave verses.",
+      "artists": [
+        "Softjaw",
+        "The Chutes",
+        "Whitney's Playland",
+        "Joel Cusumano",
+        "The Goods",
+        "Kelley Stoltz",
+        "Yea-Ming And The Rumours",
+        "Above Me",
+        "Karenin's Smile",
+        "The 1981"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No policy on the label's own pages; in a 2024 interview the founder said he works only with friends or artists vouched for by people he trusts.",
+      "demo_url": null,
+      "website": "https://dandyboyrecords.com/",
+      "bandcamp": "http://dandyboyrecords.bandcamp.com",
       "quiet": false
     },
     {
@@ -2135,6 +2490,43 @@
       "demo_url": null,
       "website": "https://www.deathwishinc.com",
       "bandcamp": "https://deathwishinc.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "dedstrange",
+      "name": "DedStrange",
+      "url": "https://indielabels.tapetownstudio.com/labels/dedstrange/",
+      "city": null,
+      "country": "US",
+      "founded_year": null,
+      "genres": [
+        "shoegaze",
+        "post-punk",
+        "noise-rock"
+      ],
+      "other_styles": [
+        "industrial",
+        "EBM"
+      ],
+      "formats": [],
+      "description": "Feedback-soaked guitars over primitive drums share space with cold analog drum machines, arpeggiated synths and chanted vocals; the records lean dark, loud and machine-driven.",
+      "artists": [
+        "A Place To Bury Strangers",
+        "Lunacy",
+        "Sunset Images",
+        "Eazyhead",
+        "Goblin Daycare",
+        "Data Animal",
+        "GOBLIN DAYCARE",
+        "Plattenbau",
+        "GIFT",
+        "Wah Together"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "The label's page says nothing about demos.",
+      "demo_url": null,
+      "website": "https://www.aplacetoburystrangers.com/dedstrange",
+      "bandcamp": "https://dedstrange.bandcamp.com/",
       "quiet": false
     },
     {
@@ -2361,6 +2753,41 @@
       "quiet": false
     },
     {
+      "id": "dog-knights-productions",
+      "name": "Dog Knights Productions",
+      "url": "https://indielabels.tapetownstudio.com/labels/dog-knights-productions/",
+      "city": null,
+      "country": "GB",
+      "founded_year": null,
+      "genres": [
+        "emo"
+      ],
+      "other_styles": [
+        "screamo",
+        "math rock"
+      ],
+      "formats": [],
+      "description": "Screamed and sung vocals over tangled, twinkling guitars that build to loud, frantic peaks, with post-rock swells and raw, close-up recordings; emotional and urgent.",
+      "artists": [
+        "Suis La Lune",
+        "鼠鼠鼠 the three mice",
+        "iwrotehaikusaboutcannibalisminyouryearbook",
+        "Radura",
+        "Beau Navire",
+        "Cissné",
+        "Cassus",
+        "Chalk Hands",
+        "Votive",
+        "Old Gray"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No explicit demo submission policy was found on the opened label pages.",
+      "demo_url": null,
+      "website": "https://dogknightsproductions.com/",
+      "bandcamp": "https://dogknightsproductions.bandcamp.com",
+      "quiet": false
+    },
+    {
       "id": "dot-dash-sounds",
       "name": "Dot Dash Sounds",
       "url": "https://indielabels.tapetownstudio.com/labels/dot-dash-sounds/",
@@ -2479,6 +2906,39 @@
       "quiet": false
     },
     {
+      "id": "dun-records",
+      "name": "Dun Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/dun-records/",
+      "city": "Dunedin",
+      "country": "NZ",
+      "founded_year": null,
+      "genres": [
+        "indie-rock",
+        "punk-rock"
+      ],
+      "other_styles": [
+        "doom"
+      ],
+      "formats": [
+        "vinyl"
+      ],
+      "description": "Young Ōtepoti guitar bands pressed straight to vinyl: slow, heavy instrumental build-ups, squalling walls of fuzz, scrappy riot grrrl punk and a dose of 90s alt-rock throwback.",
+      "artists": [
+        "Sivle Talk",
+        "Sogg",
+        "U-No Juno",
+        "Vagina Dry",
+        "Bunchy's Big Score",
+        "Dolly Possum"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": null,
+      "demo_url": null,
+      "website": null,
+      "bandcamp": null,
+      "quiet": false
+    },
+    {
       "id": "dunk-records",
       "name": "Dunk!Records",
       "url": "https://indielabels.tapetownstudio.com/labels/dunk-records/",
@@ -2513,6 +2973,48 @@
       "demo_url": "https://dunkrecords.com/pages/contact",
       "website": "https://dunkrecords.com/",
       "bandcamp": "https://dunkrecords.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "earth-libraries",
+      "name": "Earth Libraries",
+      "url": "https://indielabels.tapetownstudio.com/labels/earth-libraries/",
+      "city": "Birmingham, Alabama",
+      "country": "US",
+      "founded_year": null,
+      "genres": [
+        "indie-rock",
+        "indie-folk"
+      ],
+      "other_styles": [
+        "country",
+        "soul",
+        "lounge",
+        "experimental"
+      ],
+      "formats": [
+        "vinyl",
+        "cd",
+        "cassette"
+      ],
+      "description": "Unhurried songs with a homemade warmth: drowsy 70s-style folk-pop on electric piano, lounge-tinged pop with fuzz guitar, synths and breakbeats, and country waltzes with banjo and tape-slowed textures.",
+      "artists": [
+        "John Andrews & The Yawns",
+        "Dorio",
+        "Kacy Lee Anderson",
+        "Degler",
+        "The Mellons",
+        "Bobby Rush",
+        "Kacy Anderson",
+        "Dial Alaska",
+        "TWÏNS",
+        "Chayse Porter"
+      ],
+      "demo_status": "accepts",
+      "demo_note": "The about page lists a dedicated submissions contact handled by three staff, but gives no format or reply time.",
+      "demo_url": "https://earthlibraries.com/pages/about",
+      "website": "https://earthlibraries.com/",
+      "bandcamp": "https://earthlibraries.bandcamp.com/",
       "quiet": false
     },
     {
@@ -2630,6 +3132,44 @@
       "demo_url": "https://equalvision.com/pages/contact-evr",
       "website": "https://equalvision.com/",
       "bandcamp": "https://equalvision.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "ernest-jenning-record-co",
+      "name": "Ernest Jenning Record Co.",
+      "url": "https://indielabels.tapetownstudio.com/labels/ernest-jenning-record-co/",
+      "city": "Brooklyn",
+      "country": "US",
+      "founded_year": 2002,
+      "genres": [
+        "alternative-rock"
+      ],
+      "other_styles": [
+        "punk cabaret",
+        "archival releases"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Veteran bands making noisy, physical records: fizzing synth lines and manipulated feedback over driving krautrock drums, southern-rock riffs twisted into hardcore and post-punk, and sardonic, half-spoken vocals over No Wave tension.",
+      "artists": [
+        "Parts & Labor",
+        "The Van Pelt",
+        "Tiger Bear Wolf",
+        "Perennial",
+        "SAVAK",
+        "Oneida",
+        "Miranda And The Beat",
+        "Weezer",
+        "Carla Easton",
+        "Bach Artillerie"
+      ],
+      "demo_status": "accepts",
+      "demo_note": "The FAQ invites artists to email a link to their recordings, says the small staff tries to listen to everything, and asks for patience.",
+      "demo_url": "http://www.ernestjenning.com/pages/faq-contact",
+      "website": "http://www.ernestjenning.com/",
+      "bandcamp": "https://ejrc.bandcamp.com/",
       "quiet": false
     },
     {
@@ -3081,6 +3621,42 @@
       "quiet": false
     },
     {
+      "id": "flippin-freaks",
+      "name": "Flippin' Freaks",
+      "url": "https://indielabels.tapetownstudio.com/labels/flippin-freaks/",
+      "city": "Bordeaux",
+      "country": "FR",
+      "founded_year": null,
+      "genres": [
+        "indie-rock",
+        "noise-rock"
+      ],
+      "other_styles": [],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Buzzy guitar chords drive brisk, compact songs. Drums and voices stay audible through the distortion, with occasional loose harmonies at the edges.",
+      "artists": [
+        "trainfantome",
+        "APE AMP",
+        "Dirty Cloud",
+        "Tacoblaster",
+        "Pretty Inside",
+        "Trainfantome",
+        "Violent Sadie Mode",
+        "Th Da Freak",
+        "SIZ",
+        "Opinion"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No explicit demo submission policy was found on the opened label pages.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://flippinfreaks.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "floodlit-recordings",
       "name": "Floodlit Recordings",
       "url": "https://indielabels.tapetownstudio.com/labels/floodlit-recordings/",
@@ -3396,6 +3972,44 @@
       "demo_url": null,
       "website": "https://fuzzclub.com/",
       "bandcamp": "https://fuzzclub.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "fuzzed-up-and-astromoon-records",
+      "name": "Fuzzed Up & Astromoon Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/fuzzed-up-and-astromoon-records/",
+      "city": "Dublin",
+      "country": "IE",
+      "founded_year": null,
+      "genres": [
+        "psych-rock",
+        "indie-rock"
+      ],
+      "other_styles": [
+        "space rock",
+        "krautrock"
+      ],
+      "formats": [
+        "vinyl"
+      ],
+      "description": "Fuzzy, layered guitars and analogue synths in small lathe-cut runs, ranging from hazy psychedelic shoegaze to motorik and space-rock jams, with the occasional garage or krautrock detour.",
+      "artists": [
+        "Ghost Patterns",
+        "Magic Shoppe",
+        "The Miracle Seeds",
+        "Peer Pleasure",
+        "Sun Mahshene",
+        "Thee U.F.O",
+        "The Cult of Free Love",
+        "Johnny Zephyr",
+        "Dark Bird",
+        "White Canyon And The 5th Dimension"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No page of the label's own that could be read says anything about demos.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://fuzzedupastromoonrecords.bandcamp.com/",
       "quiet": false
     },
     {
@@ -4050,6 +4664,42 @@
       "demo_url": null,
       "website": null,
       "bandcamp": "https://hiddenbayrecords.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "hobbledehoy",
+      "name": "Hobbledehoy",
+      "url": "https://indielabels.tapetownstudio.com/labels/hobbledehoy/",
+      "city": "Adelaide",
+      "country": "AU",
+      "founded_year": 2006,
+      "genres": [
+        "indie-folk"
+      ],
+      "other_styles": [
+        "jazz",
+        "electronic",
+        "singer-songwriter"
+      ],
+      "formats": [],
+      "description": "Banjo, piano and brushed drums meet soft synth beds and programmed beats; hushed, close voices and slow tempos give a homely, intimate feel.",
+      "artists": [
+        "Holly Throsby",
+        "DEAFCULT",
+        "Luke Howard",
+        "Jamie Hay",
+        "Liam White",
+        "The Remotes",
+        "Blueline Medic",
+        "Arrows",
+        "Fourteen Nights At Sea",
+        "Owen"
+      ],
+      "demo_status": "accepts",
+      "demo_note": "Send a streaming link and a short introduction by email; the label says it cannot reply to every submission.",
+      "demo_url": "https://hobbledehoyrecords.com/help/faq/",
+      "website": "https://hobbledehoyrecords.com/",
+      "bandcamp": "https://hobbledehoy.bandcamp.com/",
       "quiet": false
     },
     {
@@ -4887,6 +5537,46 @@
       "quiet": false
     },
     {
+      "id": "kill-rock-stars",
+      "name": "Kill Rock Stars",
+      "url": "https://indielabels.tapetownstudio.com/labels/kill-rock-stars/",
+      "city": null,
+      "country": "US",
+      "founded_year": 1991,
+      "genres": [
+        "punk-rock",
+        "indie-pop"
+      ],
+      "other_styles": [
+        "electroclash",
+        "pop",
+        "archival punk"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Recent records range widely: punchy electro with rapped vocals and stabbing guitar, raspy, harmony-rich folk-rock with grunge grit, and eerie, whispered songs over gritty guitar and a steady, insistent drumbeat.",
+      "artists": [
+        "Peaches",
+        "Linda Perry",
+        "THAO",
+        "Kate Nash",
+        "Habibi",
+        "Danielle Howle",
+        "Heavens To Betsy",
+        "Mikaela Davis",
+        "Bratmobile",
+        "Deerhoof"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "The contact page lists sync, distribution, publicity and mail-order contacts but says nothing about demos.",
+      "demo_url": null,
+      "website": "https://www.killrockstars.com/",
+      "bandcamp": "https://killrockstars.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "knotwilg",
       "name": "Knotwilg",
       "url": "https://indielabels.tapetownstudio.com/labels/knotwilg/",
@@ -5162,6 +5852,44 @@
       "demo_url": null,
       "website": "http://www.learningcurverecords.com/",
       "bandcamp": "https://learningcurverecords.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "legless",
+      "name": "Legless",
+      "url": "https://indielabels.tapetownstudio.com/labels/legless/",
+      "city": null,
+      "country": "AU",
+      "founded_year": null,
+      "genres": [
+        "garage-rock",
+        "alternative-rock"
+      ],
+      "other_styles": [
+        "power pop",
+        "proto-punk"
+      ],
+      "formats": [
+        "vinyl"
+      ],
+      "description": "Melbourne-centred rock'n'roll pressed to vinyl: swaggering street punk with dense twin guitars, fuzzed-out proto-punk, power-pop hooks, and now and then hushed, nocturnal guitar songs.",
+      "artists": [
+        "Stepmother",
+        "Hedge Burners",
+        "Split System",
+        "Leatherman",
+        "The States",
+        "Doe St",
+        "Cutters",
+        "Stiff Richards",
+        "Capt Razz",
+        "Jackson Reid Briggs and The Heaters"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No page of the label's own that I could read says anything about demos.",
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://leglessrecords.bandcamp.com/music",
       "quiet": false
     },
     {
@@ -5599,6 +6327,48 @@
       "demo_url": null,
       "website": null,
       "bandcamp": "https://matieresuper.bandcamp.com",
+      "quiet": false
+    },
+    {
+      "id": "melted-ice-cream",
+      "name": "Melted Ice Cream",
+      "url": "https://indielabels.tapetownstudio.com/labels/melted-ice-cream/",
+      "city": "Christchurch",
+      "country": "NZ",
+      "founded_year": null,
+      "genres": [
+        "indie-pop"
+      ],
+      "other_styles": [
+        "alt-country",
+        "industrial",
+        "jazz",
+        "classical",
+        "folk"
+      ],
+      "formats": [
+        "vinyl",
+        "cd",
+        "cassette"
+      ],
+      "description": "Jangly, slightly ragged guitar songs with drawled vocals, now often dressed with pedal steel and fiddle, plus a few abrasive experimental records and home-dubbed cassette releases.",
+      "artists": [
+        "Fazed on a Pony",
+        "Human22",
+        "Martin Sagadin",
+        "AVON DADS",
+        "Transistors",
+        "Wurld Series",
+        "The Dance Asthmatics",
+        "Salad Boys",
+        "Best Bets",
+        "Anto Pascoe"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No explicit demo submission policy was found on the opened label pages.",
+      "demo_url": null,
+      "website": "http://www.meltedicecream.co.nz",
+      "bandcamp": "https://meltedicecream.bandcamp.com/",
       "quiet": false
     },
     {
@@ -6789,6 +7559,47 @@
       "quiet": false
     },
     {
+      "id": "righteous-babe-records",
+      "name": "Righteous Babe Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/righteous-babe-records/",
+      "city": null,
+      "country": "US",
+      "founded_year": 1990,
+      "genres": [
+        "indie-pop"
+      ],
+      "other_styles": [
+        "Americana",
+        "bluegrass and old-time",
+        "singer-songwriter folk",
+        "jazz standards",
+        "protest choir"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Acoustic songwriting at the centre: picked guitar, double banjo and close two-part harmony, often tracked live in one room; some records add layered strings and electric guitar, others lean on jazz standards or punk-edged bluegrass.",
+      "artists": [
+        "Ani DiFranco",
+        "Pieta Brown",
+        "Sweet Petunia",
+        "Floyd Mercantile",
+        "Dar Williams",
+        "Kristen Ford",
+        "Gracie And Rachel",
+        "Jocelyn Mackenzie",
+        "Todd Sickafoose",
+        "Hamell On Trial"
+      ],
+      "demo_status": "accepts",
+      "demo_note": "The FAQ says artists may post in their album and staff listen when they can, but there is no A&R department, no feedback, and the label has never signed anyone from a demo; it advises building a live following first.",
+      "demo_url": "https://www.righteousbabe.com/pages/faqs",
+      "website": "https://www.righteousbabe.com/",
+      "bandcamp": "https://righteousbabe.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "riot-season",
       "name": "Riot Season",
       "url": "https://indielabels.tapetownstudio.com/labels/riot-season/",
@@ -7449,6 +8260,39 @@
       "quiet": false
     },
     {
+      "id": "shelflife-records",
+      "name": "Shelflife Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/shelflife-records/",
+      "city": null,
+      "country": "US",
+      "founded_year": null,
+      "genres": [
+        "indie-pop",
+        "shoegaze"
+      ],
+      "other_styles": [],
+      "formats": [],
+      "description": "Sweet, softly sung tunes stay on top while the guitars range from bright chime to fuzz and feedback; the catalogue sits where gentle indie pop blurs into hazy shoegaze.",
+      "artists": [
+        "The Lions Constellation",
+        "The Blue Herons",
+        "Highspire",
+        "Soft Science",
+        "Language Of Flowers",
+        "Lovejoy",
+        "My Raining Stars",
+        "The Autocollants",
+        "The Cat's Miaow",
+        "The Simple Present"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "No page of the label's own outside Bandcamp could be read, so nothing is known about demos.",
+      "demo_url": null,
+      "website": "http://www.shelflife.com/",
+      "bandcamp": "https://shelfliferecords.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "shield-recordings",
       "name": "Shield Recordings",
       "url": "https://indielabels.tapetownstudio.com/labels/shield-recordings/",
@@ -7674,6 +8518,41 @@
       "quiet": false
     },
     {
+      "id": "slovenly-recordings",
+      "name": "Slovenly Recordings",
+      "url": "https://indielabels.tapetownstudio.com/labels/slovenly-recordings/",
+      "city": "Reno",
+      "country": "US",
+      "founded_year": 2002,
+      "genres": [
+        "punk-rock",
+        "garage-rock"
+      ],
+      "other_styles": [],
+      "formats": [
+        "vinyl"
+      ],
+      "description": "Bands from Soweto, Tokyo, Istanbul and beyond bash out short, distorted songs with little polish; most is snotty garage punk, though some records turn tight, wiry and melodic.",
+      "artists": [
+        "Twenty One Children",
+        "Gentilesky",
+        "Los Inquietos",
+        "Angel Face",
+        "Sexfaces",
+        "Gino and the Goons",
+        "Thee Headcoats",
+        "JC Thomaz & The Missing Slippers",
+        "King Automatic",
+        "Acid Baby Jesus"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": "The label's website could not be read, and no demo policy was found elsewhere.",
+      "demo_url": null,
+      "website": "http://www.slovenly.com/",
+      "bandcamp": "https://slovenly.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "slumberland-records",
       "name": "Slumberland Records",
       "url": "https://indielabels.tapetownstudio.com/labels/slumberland-records/",
@@ -7858,6 +8737,45 @@
       "quiet": false
     },
     {
+      "id": "soliti",
+      "name": "Soliti",
+      "url": "https://indielabels.tapetownstudio.com/labels/soliti/",
+      "city": "Helsinki",
+      "country": "FI",
+      "founded_year": 2011,
+      "genres": [
+        "shoegaze",
+        "dream-pop",
+        "post-rock"
+      ],
+      "other_styles": [
+        "chamber pop",
+        "jazz",
+        "singer-songwriter",
+        "electronic pop"
+      ],
+      "formats": [],
+      "description": "Melodic Finnish pop and guitar records: off-kilter riffs and punchy drums on some, horns, choir and gentle jazz chords on others, with personal, often wistful vocals.",
+      "artists": [
+        "Cats of Transnistria",
+        "Longing Louisa",
+        "STINAKO",
+        "Telephone Romeo",
+        "Ocelot",
+        "The New Tigers",
+        "Astrid Swan",
+        "Cats Of Transnistria",
+        "Black Lizard",
+        "Black Twig"
+      ],
+      "demo_status": "does_not_accept",
+      "demo_note": "Soliti's demo-policy section says it is not taking on anything else at present.",
+      "demo_url": "https://solitimusic.com/about/",
+      "website": "https://solitimusic.com/",
+      "bandcamp": "https://solitimusic.bandcamp.com/",
+      "quiet": false
+    },
+    {
       "id": "sonic-cathedral",
       "name": "Sonic Cathedral",
       "url": "https://indielabels.tapetownstudio.com/labels/sonic-cathedral/",
@@ -7970,6 +8888,43 @@
       "demo_url": "https://soundflatrecords.de/contact-impressum/",
       "website": "https://soundflatrecords.de/",
       "bandcamp": null,
+      "quiet": false
+    },
+    {
+      "id": "spartan-records",
+      "name": "Spartan Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/spartan-records/",
+      "city": "Seattle",
+      "country": "US",
+      "founded_year": null,
+      "genres": [
+        "indie-rock"
+      ],
+      "other_styles": [
+        "folk"
+      ],
+      "formats": [
+        "vinyl",
+        "cd"
+      ],
+      "description": "Guitar records for grown-ups: angular, heavy riffing from veterans of 90s post-hardcore, slow-swelling instrumental pieces without vocals, and rock songs warmed by pedal steel.",
+      "artists": [
+        "Man Mountain",
+        "Adam Rubenstein",
+        "Criteria",
+        "Shiner",
+        "84 Tigers",
+        "Rocky Votolato",
+        "Six Going On Seven",
+        "Boys Life",
+        "Mae",
+        "Unwed Sailor"
+      ],
+      "demo_status": "accepts",
+      "demo_note": "The FAQ says the label always takes demos and listens to everything, by post or by email with a press kit, but cannot always reply and asks that no audio files be attached.",
+      "demo_url": "https://spartanrecords.com/pages/about",
+      "website": "https://spartanrecords.com/",
+      "bandcamp": "https://spartanrecords.bandcamp.com/",
       "quiet": false
     },
     {
@@ -8403,6 +9358,49 @@
       "quiet": false
     },
     {
+      "id": "strange-mono",
+      "name": "Strange Mono",
+      "url": "https://indielabels.tapetownstudio.com/labels/strange-mono/",
+      "city": "Philadelphia",
+      "country": "US",
+      "founded_year": 2021,
+      "genres": [
+        "post-punk",
+        "shoegaze",
+        "lo-fi"
+      ],
+      "other_styles": [
+        "no wave",
+        "darkwave",
+        "post-metal",
+        "hardcore",
+        "pedal steel folk"
+      ],
+      "formats": [
+        "cassette",
+        "vinyl"
+      ],
+      "description": "Dark, reverb-heavy rock and scrappy home recordings side by side: slow, heavy dirges, wiry art-punk, droning dream-like guitars and hushed acoustic pieces, in small tape and vinyl runs.",
+      "artists": [
+        "Bruise Bath",
+        "Webb Chapel",
+        "False Tracks",
+        "Michael Perret & RM Davis",
+        "Body Of Research",
+        "Truculent",
+        "Sandcastle",
+        "Quagga",
+        "Ruah",
+        "Shunt"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": null,
+      "demo_url": null,
+      "website": "http://strangemono.com/",
+      "bandcamp": "https://strangemono.bandcamp.com",
+      "quiet": false
+    },
+    {
       "id": "sub-pop",
       "name": "Sub Pop",
       "url": "https://indielabels.tapetownstudio.com/labels/sub-pop/",
@@ -8678,6 +9676,46 @@
       "demo_url": "https://suicidesqueeze.net/contact/",
       "website": "https://suicidesqueeze.net/",
       "bandcamp": "https://suicidesqueeze.bandcamp.com/",
+      "quiet": false
+    },
+    {
+      "id": "sunday-drive-records",
+      "name": "Sunday Drive Records",
+      "url": "https://indielabels.tapetownstudio.com/labels/sunday-drive-records/",
+      "city": "New York",
+      "country": "US",
+      "founded_year": 2015,
+      "genres": [
+        "alternative-rock"
+      ],
+      "other_styles": [
+        "melodic hardcore",
+        "hyperpop",
+        "electronic"
+      ],
+      "formats": [
+        "vinyl",
+        "cd",
+        "cassette"
+      ],
+      "description": "Loud, melodic guitar records with 90s roots: reverb-washed shoegaze walls over hardcore grooves, airy female vocals above emo and power-pop riffs, and fast, shout-along melodic hardcore on 7-inch.",
+      "artists": [
+        "Hollow Suns",
+        "Tuffie",
+        "Feverchild",
+        "MyVeronica",
+        "Turn of Phrase",
+        "ha•zel",
+        "Moving Day",
+        "16 Underground",
+        "Anxious Arms",
+        "Mad Honey"
+      ],
+      "demo_status": "accepts",
+      "demo_note": "The info page says general inquiries and submissions go to the label's contact address; no format is specified.",
+      "demo_url": "https://www.sundaydrive-records.com/pages/info",
+      "website": "https://www.sundaydrive-records.com",
+      "bandcamp": "https://sundaydriverecords.bandcamp.com/",
       "quiet": false
     },
     {
@@ -9651,6 +10689,40 @@
       "website": "https://www.vennrecords.com/",
       "bandcamp": "https://vennrecords.bandcamp.com",
       "quiet": false
+    },
+    {
+      "id": "vi-kan-flyve",
+      "name": "Vi Kan Flyve",
+      "url": "https://indielabels.tapetownstudio.com/labels/vi-kan-flyve/",
+      "city": null,
+      "country": "DK",
+      "founded_year": null,
+      "genres": [
+        "dream-pop",
+        "indie-rock",
+        "shoegaze"
+      ],
+      "other_styles": [
+        "art pop",
+        "psychedelic pop"
+      ],
+      "formats": [
+        "cassette",
+        "vinyl"
+      ],
+      "description": "Hazy Danish-language songs built on loose, jamming drums, reverb-soaked guitars and soft vocals, drifting between pop grooves and slow, dreamy psychedelic stretches.",
+      "artists": [
+        "Hvor Er Skygge",
+        "Moon Loves Honey",
+        "Båd",
+        "Blunes"
+      ],
+      "demo_status": "not_stated",
+      "demo_note": null,
+      "demo_url": null,
+      "website": null,
+      "bandcamp": "https://vikanflyve.bandcamp.com",
+      "quiet": true
     },
     {
       "id": "vicious-circle",

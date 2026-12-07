@@ -30,7 +30,7 @@ async function postMcp(payload, env = {}) {
 
 test("dataset stats reflect bundled public Tapetown data", () => {
   const stats = getDatasetStats();
-  assert.equal(stats.labels, 261);
+  assert.equal(stats.labels, 289);
   assert.equal(stats.genres, 17);
   assert.equal(stats.sessions, 78);
   assert.equal(stats.pressing_feed_status, "awaiting_sync");
