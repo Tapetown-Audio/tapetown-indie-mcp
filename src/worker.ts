@@ -214,6 +214,18 @@ export default {
       return textResponse(renderLlmsTxt(), 200, "text/plain; charset=utf-8");
     }
 
+    if (url.pathname === "/7a9c4e2f1b8d6034a5e9f2c8d1b4a6e3.txt" && (method === "GET" || method === "HEAD")) {
+      return textResponse("7a9c4e2f1b8d6034a5e9f2c8d1b4a6e3\n", 200, "text/plain; charset=utf-8");
+    }
+
+    if (url.pathname === "/robots.txt" && (method === "GET" || method === "HEAD")) {
+      return textResponse(
+        "User-agent: *\nAllow: /\n# Agent catalog: https://mcp.tapetownstudio.com/llms.txt\n# Full tools hub: https://tools.tapetownstudio.com/\n",
+        200,
+        "text/plain; charset=utf-8"
+      );
+    }
+
     if (url.pathname === "/.well-known/mcp.json" && (method === "GET" || method === "HEAD")) {
       return jsonResponse(renderWellKnownMcp(), 200, { "cache-control": "public, max-age=300" });
     }

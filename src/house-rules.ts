@@ -57,6 +57,7 @@ export const TAPETOWN_STUDIO_PROFILE = {
     contact: "https://www.tapetownstudio.com/contact",
   },
   sister_tools: {
+    tools_hub: "https://tools.tapetownstudio.com/",
     preflight: "https://prep.tapetownstudio.com/",
     mix_notes_markers: "https://markers.tapetownstudio.com/",
     release_credits: "https://credits.tapetownstudio.com/",
