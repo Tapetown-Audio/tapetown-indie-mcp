@@ -230,6 +230,14 @@ export default {
       return jsonResponse(renderWellKnownMcp(), 200, { "cache-control": "public, max-age=300" });
     }
 
+    if (url.pathname === "/.well-known/mcp-registry-auth" && (method === "GET" || method === "HEAD")) {
+      return textResponse(
+        "v=MCPv1; k=ed25519; p=2JiIq4XI2FeYwZIohduzJT6zO5Tl9+9d7oP1RUHgftY=\n",
+        200,
+        "text/plain; charset=utf-8"
+      );
+    }
+
     if (url.pathname === "/" && (method === "GET" || method === "HEAD")) {
       return jsonResponse(
         {
