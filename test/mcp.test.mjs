@@ -275,6 +275,15 @@ test("HTTP security: read-only methods, discovery endpoints, 413 body limit, and
   assert.equal(limited.status, 429);
 });
 
+test("every response tells search engines not to index the endpoint", async () => {
+  for (const path of ["/", "/health", "/llms.txt", "/robots.txt", "/.well-known/mcp.json", "/nothing-here"]) {
+    const res = await worker.fetch(new Request(`https://mcp.tapetownstudio.com${path}`));
+    assert.equal(res.headers.get("x-robots-tag"), "noindex", path);
+  }
+  const wrongMethod = await worker.fetch(new Request("https://mcp.tapetownstudio.com/mcp", { method: "PUT" }));
+  assert.equal(wrongMethod.headers.get("x-robots-tag"), "noindex");
+});
+
 test("Streamable HTTP Worker roundtrip: batch JSON-RPC, resources/read, and error codes", async () => {
   // Batch JSON-RPC 2.0 call with two tools and one resource read
   const batchRes = await postMcp([

@@ -34,6 +34,8 @@ const CORS_HEADERS: Record<string, string> = {
   "access-control-allow-headers": "content-type, accept, mcp-protocol-version, mcp-session-id",
   "x-content-type-options": "nosniff",
   "referrer-policy": "no-referrer",
+  // An endpoint for programs, not a page for search results.
+  "x-robots-tag": "noindex",
 };
 
 function jsonResponse(body: unknown, status = 200, extraHeaders: Record<string, string> = {}): Response {
