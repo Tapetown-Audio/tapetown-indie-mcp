@@ -140,9 +140,10 @@ export function renderWellKnownMcp() {
       authentication: "none",
       read_only: true,
     },
-    stdio_package: {
-      npm: "@tapetownstudio/indie-mcp",
-      command: "npx -y @tapetownstudio/indie-mcp",
+    // Not on npm: run it from a clone of the repository.
+    stdio: {
+      repository: "https://github.com/Tapetown-Audio/tapetown-indie-mcp",
+      command: "node bin/tapetown-indie-mcp.mjs",
     },
     datasets: stats,
     tools: TOOL_DEFINITIONS.map((t) => ({ name: t.name, description: t.description })),
