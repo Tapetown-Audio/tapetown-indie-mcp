@@ -34,6 +34,8 @@ const CORS_HEADERS: Record<string, string> = {
   "access-control-allow-headers": "content-type, accept, mcp-protocol-version, mcp-session-id",
   "x-content-type-options": "nosniff",
   "referrer-policy": "no-referrer",
+  // An endpoint for programs, not a page for search results.
+  "x-robots-tag": "noindex",
 };
 
 function jsonResponse(body: unknown, status = 200, extraHeaders: Record<string, string> = {}): Response {
@@ -138,9 +140,10 @@ export function renderWellKnownMcp() {
       authentication: "none",
       read_only: true,
     },
-    stdio_package: {
-      npm: "@tapetownstudio/indie-mcp",
-      command: "npx -y @tapetownstudio/indie-mcp",
+    // Not on npm: run it from a clone of the repository.
+    stdio: {
+      repository: "https://github.com/Tapetown-Audio/tapetown-indie-mcp",
+      command: "node bin/tapetown-indie-mcp.mjs",
     },
     datasets: stats,
     tools: TOOL_DEFINITIONS.map((t) => ({ name: t.name, description: t.description })),
